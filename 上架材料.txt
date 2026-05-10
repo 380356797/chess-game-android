@@ -45,8 +45,7 @@
 
 【五、隐私政策链接】
 -----------------------------------
-请将 privacy-policy.html 部署后填入以下格式：
-https://你的用户名.github.io/chess-game-android/privacy-policy.html
+https://380356797.github.io/chess-game-android/privacy-policy.html
 
 
 【六、截图要求】

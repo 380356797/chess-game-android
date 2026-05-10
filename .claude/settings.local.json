@@ -1,0 +1,38 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(robocopy C:\\\\Users\\\\Administrator\\\\Desktop\\\\ChineseChess-master\\\\main\\\\java\\\\AICore *)",
+      "Bash(xcopy C:\\\\Users\\\\Administrator\\\\Desktop\\\\ChineseChess-master\\\\main\\\\java\\\\AICore *)",
+      "Bash(cmd *)",
+      "Bash(cp *)",
+      "Bash(cp -r \"C:/Users/Administrator/Desktop/ChineseChess-master/main/java/ChessMove\" \"C:/Users/Administrator/Desktop/ChineseChess-master/app/src/main/java/ChessMove\")",
+      "Bash(cp -r \"C:/Users/Administrator/Desktop/ChineseChess-master/main/java/CustomDialog\" \"C:/Users/Administrator/Desktop/ChineseChess-master/app/src/main/java/CustomDialog\")",
+      "Bash(cp -r \"C:/Users/Administrator/Desktop/ChineseChess-master/main/java/CustomView\" \"C:/Users/Administrator/Desktop/ChineseChess-master/app/src/main/java/CustomView\")",
+      "Bash(cp -r \"C:/Users/Administrator/Desktop/ChineseChess-master/main/java/Info\" \"C:/Users/Administrator/Desktop/ChineseChess-master/app/src/main/java/Info\")",
+      "Bash(cp -r \"C:/Users/Administrator/Desktop/ChineseChess-master/main/java/Utils\" \"C:/Users/Administrator/Desktop/ChineseChess-master/app/src/main/java/Utils\")",
+      "Bash(cp -r \"C:/Users/Administrator/Desktop/ChineseChess-master/main/res/layout\" \"C:/Users/Administrator/Desktop/ChineseChess-master/app/src/main/res/layout\")",
+      "Bash(cp -r \"C:/Users/Administrator/Desktop/ChineseChess-master/main/res/drawable/\"* \"C:/Users/Administrator/Desktop/ChineseChess-master/app/src/main/res/drawable/\")",
+      "Bash(cp -r \"C:/Users/Administrator/Desktop/ChineseChess-master/main/res/values/\"* \"C:/Users/Administrator/Desktop/ChineseChess-master/app/src/main/res/values/\")",
+      "Bash(cp -r \"C:/Users/Administrator/Desktop/ChineseChess-master/main/res/mipmap-hdpi/\"* \"C:/Users/Administrator/Desktop/ChineseChess-master/app/src/main/res/mipmap-hdpi/\")",
+      "Bash(cp -r \"C:/Users/Administrator/Desktop/ChineseChess-master/main/res/mipmap-mdpi/\"* \"C:/Users/Administrator/Desktop/ChineseChess-master/app/src/main/res/mipmap-mdpi/\")",
+      "Bash(cp -r \"C:/Users/Administrator/Desktop/ChineseChess-master/main/res/mipmap-xhdpi/\"* \"C:/Users/Administrator/Desktop/ChineseChess-master/app/src/main/res/mipmap-xhdpi/\")",
+      "Bash(cp -r \"C:/Users/Administrator/Desktop/ChineseChess-master/main/res/mipmap-xxhdpi/\"* \"C:/Users/Administrator/Desktop/ChineseChess-master/app/src/main/res/mipmap-xxhdpi/\")",
+      "Bash(cp -r \"C:/Users/Administrator/Desktop/ChineseChess-master/main/res/mipmap-xxxhdpi/\"* \"C:/Users/Administrator/Desktop/ChineseChess-master/app/src/main/res/mipmap-xxxhdpi/\")",
+      "Bash(./gradlew assembleDebug)",
+      "Bash(tasklist)",
+      "Bash(taskkill //F //IM emulator.exe)",
+      "Bash(taskkill //F //IM qemu-system-x86_64.exe)",
+      "Bash(taskkill //F //IM adb.exe)",
+      "Bash(keytool *)",
+      "Bash(./gradlew assembleRelease)",
+      "Bash(jarsigner -verify -verbose \"C:/Users/Administrator/Desktop/ChineseChess-master/app/build/outputs/apk/release/app-release.apk\")",
+      "Bash(gh auth *)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)",
+      "Bash(gh repo *)",
+      "Bash(gh release create v1.0 '中国象棋-v1.0-release.apk#中国象棋-v1.0.apk' --title 'v1.0 - 首个发布版本' --notes '中国象棋 Android 应用首个发布版本 *)",
+      "Bash(git push *)"
+    ]
+  }
+}
